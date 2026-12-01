@@ -54,4 +54,126 @@ What is the difference between = and ==?
 *== used to check both value and type
 
 
+What are generators?
+*A generator is a special type of function that uses "yield" instead of return 
+*Yeild produces series of multiple results where return returns only one result
+Example:
+def fun(num):
+  for i in range(num):
+    yield(i)
+
+for i in fun(10):
+  print(i)
+  
+
+what is ENUMERATE?
+*Enumerate function takes list or tuple or string as input and returns output in the format of (index,value)
+example:
+l=["ganga",20,"hs"]
+for i in enumerate(l):
+  print(i)
+
+what is zip in python?
+*Zip is used to combine 2 or more iterables(lists or strings) element by element
+*It is used to return as a pair.
+*when 2 lists are not same size then it returns it minimum length pairs.If we want to have the longest length pair then we use zip_longest and that is automatically filled with NONE
+If we want to use some value instead of None we use fillvalue
+Example:
+names = ["Ganga", "Ravi", "Priya"]
+ages = [23, 25, 24]
+result = zip(names, ages)
+print(list(result))
+
+
+Difference btw shallow copy and deep copy?
+*shallow copy Creates a new outer object, shared nested objects. wheras deep copy Creates independent copies recursively, independent nested objects.
+
+What is exception handling in Python?
+Exception handling in Python is a mechanism used to handle runtime errors without stopping the entire program unexpectedly.
+Python provides four main keywords for exception handling:
+1. try: Contains the code that might cause an exception.
+2. except: Handles the exception if an error occurs.
+3. else: Executes when no exception occurs in the try block.
+4. finally: Executes whether an exception occurs or not.
+Examples: ZeroDivisionError, index error, typeerror
+
+
+What are Python Modules and Packages?
+Module
+A module is a single Python file (.py) that contains functions, classes, or variables.
+We can import a module into another Python file and reuse its code.
+It helps avoid code duplication.
+Example
+# calculator.py
+def add(a, b):
+    return a + b
+def subtract(a, b):
+    return a - b
+
+#importing calculater module
+import calculator
+print(calculator.add(10, 20))
+
+Package
+A package is a collection of related Python modules organized inside a directory.
+It helps organize large applications into multiple modules.
+Example:
+my_project/
+│
+├── main.py
+│
+└── calculator/
+    ├── __init__.py
+    ├── addition.py
+    └── subtraction.py
+
+from calculator import addition
+print(addition.add(10, 20))
+
+
+What is the difference between multithreading and multiprocessing?
+Multithreading allows multiple threads to execute within a single process, sharing the same memory. It is mainly useful for I/O-bound tasks such as API calls and file operations. 
+Multiprocessing uses multiple independent processes with separate memory spaces and is useful for CPU-bound tasks because it can utilize multiple CPU cores. In Python, the GIL is an important consideration when choosing between them."
+
+
+What is the difference between a Thread and a Process in Python?
+A process is an independent program that is currently running, whereas a thread is a smaller unit of execution within a process.
+
+
+What is the difference between concurrency and parallelism?
+"Concurrency means handling multiple tasks by switching between them, whereas parallelism means executing multiple tasks at the same time."
+
+
+What are lambda functions?
+A lambda function is a small anonymous(function without a name) function in Python. It can have multiple arguments but only one expression. It is mainly used for simple operations.
+They are commonly used with:
+- map()
+- filter()
+- sorted()
+Example:
+ans=lambda a,b: a+b
+print(ans(10,20))
+
+
+Difference between map(),filter() and sorted()
+map()
+*Applies a function to every element in a list.
+Example:
+l=[1,2,3,4]
+a=list(map(lambda x:x*2,l))
+print(a)
+
+Filter()
+*Selects only the elements that satisfy a condition.
+l=[1,2,3,4]
+a=list(filter(lambda x:x%2==0,l))
+print(a)
+
+sorted()
+*Sorts elements in ascending or descending order.
+numbers = [5, 2, 8, 1, 3]
+result = sorted(numbers)
+print(result)
+
+
 
