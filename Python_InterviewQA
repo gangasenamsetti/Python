@@ -176,4 +176,10 @@ result = sorted(numbers)
 print(result)
 
 
+What is List Comprehension in Python?
+List comprehension is a simple and short way to create a new list using a single line of code.
+Instead of writing a for loop, we can use list comprehension.
+
+
+
 
