@@ -1,0 +1,57 @@
+What are the main features of Python?
+*Python is a high-level, interpreted language 
+*Interpreted Language: Python executes code line by line using an interpreter. We don't need to compile it manually.
+*Dynamically Typed: We don't need to declare the variable's data type explicitly. Python identifies it automatically.
+*Object-Oriented: Python supports classes, objects, inheritance, polymorphism, and encapsulation.
+*Platform Independent: Python code can run on Windows, Linux, and macOS with the appropriate Python environment.
+
+
+List: An ordered and mutable collection that allows duplicate values. It uses square brackets [].
+Tuple: An ordered and immutable collection that allows duplicate values. It uses parentheses ().
+Set: An unordered collection of unique elements. It does not allow duplicates. It uses curly brackets {}.
+Dictionary: Stores data in key-value pairs. It is mutable, maintains insertion order, and does not allow duplicate keys.
+
+Feature	List	Tuple	Set	Dictionary
+Ordered	Yes	Yes	No	Yes
+Mutable	Yes	No	Yes	Yes
+Duplicates	Yes	Yes	No	Unique keys
+Access	Index	Index	No indexing	Keys
+
+*What is the difference between mutable and immutable objects?
+Mutable objects can be modified after creation. EX: list,set,dict
+Unmutable objects cannt be modified after creation. EX: tuple,string
+
+
+What are *args and **kwargs in Python?
+1. args (Non-keyword arguments or positional arguments)
+- *args allows us to pass multiple positional arguments to a function.
+- It stores the arguments as a tuple.
+- We use it when we don't know how many arguments will be passed.
+Example:
+def add_numbers(*args):
+    return sum(args)
+print(add_numbers(10, 20, 30))
+
+2. kwargs (Keyword arguments)
+- **kwargs allows us to pass multiple keyword arguments to a function.
+- It stores the arguments as a dictionary.
+- Each argument is stored as a key-value pair.
+Example:
+def student_details(**kwargs):
+    for key, value in kwargs.items():
+        print(key, value)
+student_details(name="Ganga", age=23, city="Hyderabad")
+
+
+What is the difference between is and ==?
+== checks whether two objects have the same value, whereas is checks whether two variables refer to the same object in memory.
+For example, two different lists can have the same values, so == returns True, but is returns False
+- == → Same value?
+- is → Same object?
+
+What is the difference between = and ==?
+*= is used to assign a value to a variable
+*== used to check both value and type
+
+
+
