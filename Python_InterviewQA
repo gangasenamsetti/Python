@@ -64,7 +64,12 @@ def fun(num):
 
 for i in fun(10):
   print(i)
-  
+
+
+What is a Decorator in Python?
+A decorator in Python is a function that adds extra functionality to another function without modifying its original code.
+In simple words, a decorator allows us to extend the behaviour of an existing function.
+
 
 what is ENUMERATE?
 *Enumerate function takes list or tuple or string as input and returns output in the format of (index,value)
