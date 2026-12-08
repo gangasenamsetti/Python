@@ -1,0 +1,86 @@
+what is a class?
+A class is a blue print of real world entity
+
+What is Object-Oriented Programming (OOP) in Python?
+Object-Oriented Programming (OOP) is a programming approach where we organize code using classes and objects.
+
+
+Explain the four pillars of OOP
+Four Pillars of OOP in Python
+The four main pillars of Object-Oriented Programming (OOP) are:
+1. Encapsulation
+2. Abstraction
+3. Inheritance
+4. Polymorphism
+
+1. Encapsulation
+Definition: Encapsulation means wrapping data (variables) and methods (functions) together inside a class and controlling access to that data.
+
+Abstraction
+Definition: Abstraction means hiding internal implementation details and showing only the necessary functionality to the user.
+
+Inheritance
+Definition: Inheritance means one class can acquire the properties and methods of another class.
+In simple words, a child class can reuse the code of a parent class.
+Types of inheritance in Python:
+1. Single inheritance
+2. Multiple inheritance
+3. Multilevel inheritance
+4. Hierarchical inheritance
+5. Hybrid inheritance
+
+Polymorphism
+Definition: Polymorphism means one name or interface can have different behaviours depending on the object.
+Types of ploymorphism:
+1.method overriding (run time)
+2.method overloading (compile time)
+
+Method Overriding (Runtime Polymorphism)
+When a child class provides its own implementation of a method already defined in its parent class, it is called method overriding.
+example:
+class Vehicle:
+    def start(self):
+        print("Vehicle is starting")
+class Car(Vehicle):
+    def start(self):
+        print("Car starts with a button")
+vehicle = Vehicle()
+vehicle.start()
+car = Car()
+car.start()
+
+Method Overloading (Compile-time style polymorphism)
+Method overloading means using the same method name with different numbers or types of parameters.
+Note: Python does not directly support traditional method overloading like Java or C++. We can achieve similar behaviour using default arguments or *args.
+example
+class Calculator {
+    int add(int a, int b) {
+        return a + b;
+    }
+    int add(int a, int b, int c) {
+        return a + b + c;
+    }
+}
+example2
+class Calculator:
+    def add(self, a, b=0, c=0):
+        return a + b + c
+
+obj = Calculator()
+
+print(obj.add(10, 20))
+print(obj.add(10, 20, 30))
+
+
+
+
+What is the difference between Instance, Class and Static Methods in Python?
+Python has three types of methods inside a class:
+1. Instance method
+2. Class method
+3. Static method
+Instance methods use self to access instance variables.
+Class methods use cls to access or modify class variables and are defined using @classmethod. 
+Static methods are defined using @staticmethod and don't receive self or cls. They are generally used for utility operations that are related to the class
+
+
